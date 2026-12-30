@@ -1,30 +1,25 @@
-### Live services
+CS student at Santa Clara University. I build software about the physical world, plus tools for running coding agents.
 
-- **[commutescout](https://commutescout.com)** - live road conditions across 37 US states from 55 official agency feeds: map, route planner, toll pricing, and an assistant you can ask about a drive. The same data is a public REST API and an MCP server, and [Flare](https://commutescout.com/developers) lets anyone plug in their own alert source.
-- **[fiberwatch](https://getfiberwatch.com)** - type any US address, see every ISP that files coverage there, and get an email when something better arrives. Built on 49 million FCC records.
-- **[outagewatch](https://github.com/nicglazkov/outagewatch)** - PG&E outage alerts with live restoration estimates. iPhone, Android, and an installable web app.
+### [Switchboard](https://github.com/nicglazkov/switchboard)
 
-### Apps
+One board for the coding agents running on all my computers. It shows which chats need an answer, and I can reply there or open the terminal. A small helper on each computer reports to a server I run myself, so there's no account.
 
-- **[chaincheck](https://github.com/nicglazkov/chaincheck)** - Tahoe winter driving: chains, closures, storm timing, resort snow. iPhone and Android.
-- **[brake-bedding](https://github.com/nicglazkov/brake-bedding)** - a brake bedding coach with live GPS speed cues. iPhone and Android.
-- **[highway-radar-sabre-plus](https://github.com/nicglazkov/highway-radar-sabre-plus)** - multi-source Highway Radar plugin. 1,100+ downloads.
+### [CommuteScout](https://commutescout.com)
 
-### Desktop utilities
+Live road conditions for 37 US states: a map, a route planner, and an MCP server so Claude or ChatGPT can use the same data. I [test how well AI models use it](https://github.com/nicglazkov/commutescout/blob/main/EVALS.md) against recorded road data. [Code](https://github.com/nicglazkov/commutescout)
 
-- **[overhang](https://github.com/nicglazkov/overhang)** - recovers the menu bar icons macOS hides behind the notch.
-- **[jotbay](https://github.com/nicglazkov/jotbay)** - keeps a folder of markdown notes in sync across every machine you use.
-- **[pixel-audio-bridge](https://github.com/nicglazkov/pixel-audio-bridge)** - hear your Android phone through the headphones connected to your Mac.
-- **[gcloud-dot](https://github.com/nicglazkov/gcloud-dot)** - a menu bar dot that knows whether your gcloud session will survive your next command. macOS, Windows, and Linux.
+### [SABRE Plus](https://github.com/nicglazkov/highway-radar-sabre-plus)
 
-All four install from my [Homebrew tap](https://github.com/nicglazkov/homebrew-tap); jotbay and gcloud-dot also run on Windows and Linux.
+An Android plugin that adds CHP incidents, Waze alerts, Caltrans lane closures, wildfires and chain controls to Highway Radar. Over 1,800 downloads.
 
-### Longer-running
+### [Chalkboard](https://github.com/nicglazkov/Chalkboard)
 
-- **[Switchboard](https://github.com/nicglazkov/switchboard)** - one board for the Claude Code chats on all your computers: see which need you, answer them, open their terminals, and start new ones on any machine. macOS, Windows, and Linux.
-- **[Chalkboard](https://chalkboard.studio)** - any topic into a narrated math animation. Open source; hosted version in private beta.
-- **[UR10 chess robot](https://github.com/FH-EngineeringClub/UR10_Workspace)** - a written-off industrial arm we rebuilt to play chess.
+Turns a topic into a narrated math video. Claude writes and checks the script, Manim draws it, and the narration stays in sync with the animation.
 
-### About
+### Smaller things
 
-CS student at Santa Clara University. I build these because I want them to exist, and I keep them running because other people started using them.
+- [jotbay](https://github.com/nicglazkov/jotbay): markdown notes synced through your own git repo
+- [gcloud-dot](https://github.com/nicglazkov/gcloud-dot): shows when your gcloud login is about to expire
+- [outagewatch](https://github.com/nicglazkov/outagewatch): PG&E outage alerts
+- [chaincheck](https://github.com/nicglazkov/chaincheck): chain controls and closures on the way to Tahoe
+- [UR10 chess robot](https://github.com/FH-EngineeringClub/UR10_Workspace): an old industrial arm we rebuilt to play chess
