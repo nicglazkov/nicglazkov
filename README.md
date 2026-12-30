@@ -2,12 +2,12 @@
 
 - **[commutescout](https://commutescout.com)** - live road conditions across 37 US states from 55 official agency feeds: map, route planner, toll pricing, and an assistant you can ask about a drive. The same data is a public REST API and an MCP server, and [Flare](https://commutescout.com/developers) lets anyone plug in their own alert source.
 - **[fiberwatch](https://getfiberwatch.com)** - type any US address, see every ISP that files coverage there, and get an email when something better arrives. Built on 49 million FCC records.
-- **[outagewatch](https://github.com/nicglazkov/outagewatch)** - PG&E outage alerts with live restoration estimates. iPhone ([TestFlight](https://testflight.apple.com/join/YqeVwyat)), Android, and an installable web app.
+- **[outagewatch](https://github.com/nicglazkov/outagewatch)** - PG&E outage alerts with live restoration estimates. iPhone, Android, and an installable web app.
 
 ### Apps
 
-- **[chaincheck](https://github.com/nicglazkov/chaincheck)** - Tahoe winter driving: chains, closures, storm timing, resort snow. iPhone ([TestFlight](https://testflight.apple.com/join/fAuhRHU8)) and Android.
-- **[brake-bedding](https://github.com/nicglazkov/brake-bedding)** - a brake bedding coach with live GPS speed cues. iPhone ([TestFlight](https://testflight.apple.com/join/KDtbBckw)) and Android.
+- **[chaincheck](https://github.com/nicglazkov/chaincheck)** - Tahoe winter driving: chains, closures, storm timing, resort snow. iPhone and Android.
+- **[brake-bedding](https://github.com/nicglazkov/brake-bedding)** - a brake bedding coach with live GPS speed cues. iPhone and Android.
 - **[highway-radar-sabre-plus](https://github.com/nicglazkov/highway-radar-sabre-plus)** - multi-source Highway Radar plugin. 1,100+ downloads.
 
 ### Desktop utilities
